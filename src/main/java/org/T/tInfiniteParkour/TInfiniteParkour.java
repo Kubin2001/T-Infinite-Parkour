@@ -8,7 +8,9 @@ public final class TInfiniteParkour extends JavaPlugin {
     public void onEnable () {
 	// Plugin startup logic
         Helpers.Init ();
+        ParkourManager.Init (this);
         getCommand ("place").setExecutor (new PlaceCommand ());
+        getCommand ("parkour").setExecutor (new ParkourCommand ());
 
     }
 

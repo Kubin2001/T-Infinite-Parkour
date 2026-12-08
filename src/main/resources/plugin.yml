@@ -8,3 +8,9 @@ commands:
     usage: /<command>
     description: Place block near player
     permission: tInf.place
+
+  parkour:
+    usage: /<command>
+    description: Teleports player on parkour site
+    permission: tInf.parkour
+
