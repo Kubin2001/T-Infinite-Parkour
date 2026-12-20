@@ -19,7 +19,7 @@ public class ParkourCommand implements CommandExecutor {
 	}
 
 
-	if(!ParkourManager.Add(p)){
+	if(!ParkourManager.Add(p.getUniqueId())){
 	    Helpers.SendFormated (p, "&4You are already in parkour");
 	    return true;
 	}
